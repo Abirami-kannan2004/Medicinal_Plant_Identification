@@ -1,0 +1,18 @@
+# requirements.txt
+# Run: pip install -r requirements.txt
+#
+# NOTE: TensorFlow 2.10 is the LAST version with native Windows GPU support
+# For NVIDIA GPU on Windows — use tensorflow==2.10.0
+# For CPU only — you can use tensorflow==2.15.0
+
+tensorflow==2.10.0
+xgboost==2.0.3
+scikit-learn==1.4.0
+numpy==1.24.3
+Pillow==10.3.0
+matplotlib==3.8.0
+seaborn==0.13.2
+tqdm==4.66.2
+flask==3.0.3
+werkzeug==3.0.3
+opencv-python==4.9.0.80
